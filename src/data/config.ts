@@ -51,7 +51,7 @@ const config = {
   // PDFs in /public. Set one to null to hide its buttons and links.
   // After replacing a PDF, change the ?v= date so browsers fetch the new file.
   resume: "/Matthew_Lee_Resume.pdf?v=2026-12-22" as string | null,
-  cv: "/Matthew_Lee_CV.pdf?v=2026-12-22" as string | null,
+  cv: "/Matthew_Lee_CV.pdf?v=2026-12-22b" as string | null,
 
   // Social preview image in /public (1200x630 works well). null = none.
   ogImage: "/og.png" as string | null,
